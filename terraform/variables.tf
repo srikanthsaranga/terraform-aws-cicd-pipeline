@@ -2,13 +2,13 @@
 variable "aws_region" {
   description = "AWS region for deployment"
   type        = string
-  default     = "eu-north-1"
+  default     = "ap-southeast-2"
 }
 
 variable "availability_zone" {
   description = "AWS availability zone"
   type        = string
-  default     = "eu-north-1b"
+  default     = "ap-southeast-2"
 }
 
 variable "project_name" {
