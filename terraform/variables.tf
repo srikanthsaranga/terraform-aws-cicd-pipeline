@@ -8,7 +8,7 @@ variable "aws_region" {
 variable "availability_zone" {
   description = "AWS availability zone"
   type        = string
-  default     = "ap-southeast-2"
+  default     = "ap-southeast-2a"
 }
 
 variable "project_name" {
